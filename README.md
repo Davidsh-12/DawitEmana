@@ -14,7 +14,7 @@ I’m a **multidisciplinary creative** with expertise in **graphic design, motio
 I help brands and creators transform ideas into visuals that **engage, convert, and inspire**.  
 
 ✨ Achievements:  
-- Delivered **YouTube thumbnails** across finance, crime, travel, and K-Drama channels  
+- Delivered **YouTube thumbnails** across finance, crime, travel, and K- drama channels 
 - Boosted client CTR by **up to 30%** with optimized designs and A/B testing  
 - Produced **motion graphics idents, shorts, and 3D animations** for agencies in Italy & France  
 
