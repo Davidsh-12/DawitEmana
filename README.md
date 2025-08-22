@@ -1,8 +1,8 @@
 # 👋 Hi, I’m Dawit Emana  
 **Graphic Design | Content Creation | Video Editing | Motion Graphics | 3D Animation**  
 
-📍 Milan, Italy  
-📧 yourname@email.com  
+📍 Rome, Italy  
+📧 itsdavidsh10@gmail.com
 
 ## 📂 Portfolio  
 🎨 [Behance](https://behance.net/yourname) | 🔗 [🔗 [Upwork Profile](https://www.upwork.com/freelancers/dawite6?mp_source=share)
