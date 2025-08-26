@@ -26,7 +26,7 @@ I help brands and creators transform ideas into visuals that **engage, convert, 
 - Photoshop, Illustrator, Canva Pro, Figma  
 
 🎬 **Video Editing & Motion**  
-- Premiere Pro, After Effects, CapCut  
+- Premiere Pro, After Effects, DaVinci Resolve
 
 🌀 **3D Animation**  
 - Blender (modeling, rendering, animation)  
