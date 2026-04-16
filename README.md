@@ -36,6 +36,54 @@ I help brands and creators transform ideas into visuals that **engage, convert, 
 
 ---
 
+# 🎬 E Commerce UGC Ads and VSL Editor
+
+Freelance | Omni Brands GmbH  
+📅 Oct 2025 – Present | 📍 Remote (Rome, Italy)
+
+---
+
+## 🚀 Overview
+Worked as a video editor for a global direct to consumer brand, creating high converting UGC ads and Video Sales Letters for the Zimeo product line across international markets including the United States, France, and Germany.
+
+---
+
+## 🔑 Key Work
+
+### 🎯 Advertising Creative Development
+- Collaborated with the marketing team to develop and test new advertising concepts for paid social campaigns  
+- Iterated multiple creative angles to improve engagement, retention, and conversion performance  
+
+### 📱 UGC Ad Editing
+- Transformed raw creator footage into high performing UGC style ads  
+- Focused on strong hooks, audience retention, and clear product messaging for social platforms  
+
+### 🧠 Video Sales Letters (VSLs)
+- Produced structured VSLs that communicate product value in a clear and persuasive flow  
+- Built storytelling sequences designed to guide viewers toward purchase decisions  
+
+### 🌍 Localization & Adaptation
+- Adapted creatives for US, French, and German markets  
+- Adjusted tone, pacing, and messaging to match cultural and audience expectations  
+
+---
+
+## 🛠 Tools Used
+- Adobe Premiere Pro  
+- Adobe After Effects  
+- AI assisted editing tools  
+- Social media ad optimization workflows  
+
+---
+
+## 📊 Focus Areas
+- UGC style ad creatives  
+- Direct response video ads  
+- DTC performance marketing  
+- High converting social media creatives  
+
+
+
 ## 💼 Experience (Highlights)  
 - **Freelance Graphic Designer & Video Editor (2022–Present)**  
   Created **YouTube thumbnails, motion graphics, 3D visuals, digital art, and logos** for international clients.  
