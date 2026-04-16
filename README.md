@@ -5,7 +5,7 @@
 📧 itsdavidsh10@gmail.com
 
 ## 📂 Portfolio  
-🎨 [Behance](https://behance.net/yourname) | 🔗 [🔗 [Upwork Profile](https://www.upwork.com/freelancers/dawite6?mp_source=share)
+| 🔗 [🔗 [Upwork Profile](https://www.upwork.com/freelancers/dawite6?mp_source=share)
 
 ---
 
